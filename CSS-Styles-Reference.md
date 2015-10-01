@@ -38,7 +38,7 @@ DesignSafe "fancy" headers can be implemented with the following markup:
 <h1 class="headline headline-research"><span class="hl-research">Research</span><br>Workbench</h1>
 ```
 
-This will render a header like the following: TODO
+This will render a header like the following: {{{TODO: add image}}}
 
 For headers in each category color, simply replace `research` with the desired category shorthand to apply that color underline (and highlight.)
 
@@ -49,9 +49,54 @@ For headers in each category color, simply replace `research` with the desired c
 
 # Box styles
 
+For the "box" page components use the following markup:
+
+```
+<div class="box">
+  <div class="box-topper box-topper-research">
+    <i class="ds-icon ds-icon-cloud-disk"></i>
+  </div>
+  <div class="box-content">
+    <h4>Headline</h4>
+    <p>Lorem ipsum dolor amet...</p>
+  </div>
+</div>
+```
+
+The `box-topper` color can be modified for each site category with the following class modifiers:
+
+- `box-topper-research`
+- `box-topper-ef`
+- `box-topper-community`
+- `box-topper-learning`
+
+
+
 # Custom Icons
 
+To apply DesignSafe custom icons, use the following markup, replacing `{icon-class-name}` with the desired icon:
 
+```
+<i class="ds-icon ds-icon-{icon-class-name}"></i>
+```
+
+The following icon class names are available:
+
+| Class Name | Icon Name | Image |
+| ---------- | --------- | ----- |
+| .ds-icon-cloud-disk | |
+| .ds-icon-desktop-compass | |
+| .ds-icon-portal-eye | |
+| .ds-icon-portal-code | |
+| .ds-icon-home | |
+| .ds-icon-desktop-calendar | |
+| .ds-icon-document-bolt | |
+| .ds-icon-group | |
+| .ds-icon-group-add | |
+| .ds-icon-toolbox | |
+| .ds-icon-document-copy | |
+| .ds-icon-support | |
+| .ds-icon-lightbulb | |
 
 
 [1]: http://getbootstrap.com/css
