@@ -6,17 +6,24 @@ The following custom styles are implemented for DesignSafe:
 
 The following colors are used throughout the site, one color per major site section:
 
-| Category/Section | Color   |
-| ---------------- | ------_ |
-| Research Workbench | #136ac9 | 
-| Experimental Facilities | #ca463e |
-| NHERI Community | #6caa39 |
-| Learning Center | #a5a4a4 |
-
+| Category/Section | Shorthand | Color   |
+| ---------------- | --------- |------- |
+| Research Workbench | `research` | #136ac9 | 
+| Experimental Facilities | `ef` | #ca463e |
+| NHERI Community | `community` | #6caa39 |
+| Learning Center | `learning` | #a5a4a4 |
 
 # Header Styles
 
-There are four cate
+DesignSafe "fancy" headers can be implemented with the following markup:
+
+<h1 class="headline headline-research"><span class="hl-research">Research</span><br>Workbench</h1>
+
+This will render a header like the following: TODO
+
+
+
+# Highlight colors
 
 # Box styles
 
