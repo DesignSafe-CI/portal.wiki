@@ -84,19 +84,19 @@ The following icon class names are available:
 
 | Class Name | Icon Name | Image |
 | ---------- | --------- | ----- |
-| .ds-icon-cloud-disk | |
-| .ds-icon-desktop-compass | |
-| .ds-icon-portal-eye | |
-| .ds-icon-portal-code | |
-| .ds-icon-home | |
-| .ds-icon-desktop-calendar | |
-| .ds-icon-document-bolt | |
-| .ds-icon-group | |
-| .ds-icon-group-add | |
-| .ds-icon-toolbox | |
-| .ds-icon-document-copy | |
-| .ds-icon-support | |
-| .ds-icon-lightbulb | |
+| .ds-icon-cloud-disk | | ![]( https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Data-Depot.png) |
+| .ds-icon-desktop-compass | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Disc-Workspace.png) |
+| .ds-icon-portal-eye | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Recon.png) |
+| .ds-icon-portal-code | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Dev-port.png) |
+| .ds-icon-home | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Fac-list.png) |
+| .ds-icon-desktop-calendar | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Schedule.png) |
+| .ds-icon-document-bolt | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Rapid.png) |
+| .ds-icon-group | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Exist-Comm.png) |
+| .ds-icon-group-add | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-New-Comm.png) |
+| .ds-icon-toolbox | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Comm-tools.png) |
+| .ds-icon-document-copy | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Train-Resources.png) |
+| .ds-icon-support | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Use-Support.png) |
+| .ds-icon-lightbulb | | ![](https://designsafe01.tacc.utexas.edu/static/images/ds-icons/Icon-Students.png) |
 
 
 [1]: http://getbootstrap.com/css
