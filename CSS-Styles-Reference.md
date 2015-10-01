@@ -84,18 +84,18 @@ The following icon class names are available:
 
 | Class Name | Icon Name | Image |
 | ---------- | --------- | ----- |
-| .ds-icon-cloud-disk | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Data-Depot.png) |
-| .ds-icon-desktop-compass | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Disc-Workspace.png) |
-| .ds-icon-portal-eye | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Recon.png) |
-| .ds-icon-portal-code | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Dev-port.png) |
-| .ds-icon-home | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Fac-list.png) |
-| .ds-icon-desktop-calendar | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Schedule.png) |
-| .ds-icon-document-bolt | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Rapid.png) |
-| .ds-icon-group | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Exist-Comm.png) |
-| .ds-icon-group-add | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-New-Comm.png) |
-| .ds-icon-toolbox | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Comm-tools.png) |
-| .ds-icon-document-copy | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Train-Resources.png) |
-| .ds-icon-support | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Use-Support.png) |
-| .ds-icon-lightbulb | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Students.png) |
+| `.ds-icon-cloud-disk` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Data-Depot.png) |
+| `.ds-icon-desktop-compass` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Disc-Workspace.png) |
+| `.ds-icon-portal-eye` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Recon.png) |
+| `.ds-icon-portal-code` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Dev-port.png) |
+| `.ds-icon-home` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Fac-list.png) |
+| `.ds-icon-desktop-calendar` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Schedule.png) |
+| `.ds-icon-document-bolt` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Rapid.png) |
+| `.ds-icon-group` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Exist-Comm.png) |
+| `.ds-icon-group-add` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-New-Comm.png) |
+| `.ds-icon-toolbox` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Comm-tools.png) |
+| `.ds-icon-document-copy` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Train-Resources.png) |
+| `.ds-icon-support` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Use-Support.png) |
+| `.ds-icon-lightbulb` | | ![](https://designsafe-ci.org/static/images/ds-icons/Icon-Students.png) |
 
 [1]: http://getbootstrap.com/css
