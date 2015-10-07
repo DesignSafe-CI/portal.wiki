@@ -42,7 +42,7 @@ DesignSafe "fancy" headers can be implemented with the following markup:
 
 This will render a header like the following:
 
-![headline-header.jpg](https://github.com/DesignSafe-CI/portal/wiki/images/headline-header.jpg)
+![headline header image](https://github.com/DesignSafe-CI/portal/wiki/images/headline-header.png)
 
 For headers in each category color, simply replace `research` with the desired category shorthand to apply that color underline (and highlight.)
 
