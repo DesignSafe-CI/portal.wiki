@@ -8,7 +8,7 @@ The following colors are used throughout the site, one color per major site sect
 
 | Category/Section | Shorthand | Color   |
 | ---------------- | --------- |------- |
-| Research Workbench | `research` | #136ac9 | 
+| Research Workbench | `research` | <span style="color:#136ac9">#136ac9</span> | 
 | Experimental Facilities | `ef` | #ca463e |
 | NHERI Community | `community` | #6caa39 |
 | Learning Center | `learning` | #a5a4a4 |
