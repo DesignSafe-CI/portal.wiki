@@ -1,3 +1,5 @@
+![Style Tile](https://github.com/DesignSafe-CI/portal/wiki/images/style-tile.jpg)
+
 DesignSafe-CI uses a bootstrap-based theme, so for most styles you can simply follow the [documentation for bootstrap][1].
 
 The following custom styles are implemented for DesignSafe:
@@ -38,7 +40,9 @@ DesignSafe "fancy" headers can be implemented with the following markup:
 <h1 class="headline headline-research"><span class="hl-research">Research</span><br>Workbench</h1>
 ```
 
-This will render a header like the following: {{{TODO: add image}}}
+This will render a header like the following:
+
+![headline-header.jpg](https://github.com/DesignSafe-CI/portal/wiki/images/headline-header.jpg)
 
 For headers in each category color, simply replace `research` with the desired category shorthand to apply that color underline (and highlight.)
 
