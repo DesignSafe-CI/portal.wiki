@@ -5,8 +5,12 @@ To move data from production to development use the Django [dumpdata][1] command
 Run an instance of the DesignSafe `django` container with a production environment config. Map in a local volume to export data to:
 
 ```
-user@localhost   $ docker run -it --rm -v /path/to/datadump:/datadump --env-file designsafe.env portal_django bash
-root@<container> # ./manage.py dumpdata --exclude=cmsplugin_cascade.Segmentation > /datadump/datadump.json
+user@localhost   $ docker run -it --rm -v /path/to/datadump:/datadump \
+                     --env-file designsafe.env portal_django bash
+root@<container> # ./manage.py dumpdata \
+                     --exclude=cmsplugin_cascade.Segmentation \
+                     --exclude=contenttypes --exclude=auth.Permission \
+                     > /datadump/datadump.json
 root@<container> # exit
 ```
 
