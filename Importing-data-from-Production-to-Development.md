@@ -7,9 +7,8 @@ Run an instance of the DesignSafe `django` container with a production environme
 ```
 user@localhost   $ docker run -it --rm -v /path/to/datadump:/datadump \
                      --env-file designsafe.env portal_django bash
-root@<container> # ./manage.py dumpdata \
+root@<container> # python manage.py dumpdata --natural-foreign --natural-primary \
                      --exclude=cmsplugin_cascade.Segmentation \
-                     --exclude=contenttypes --exclude=auth.Permission \
                      > /datadump/datadump.json
 root@<container> # exit
 ```
